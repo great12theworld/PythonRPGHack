@@ -29,10 +29,14 @@ class phantomRouteEvents:
             self.print_cool("\nYou accquire 100k chips for the Initiative by stealing from a variety of other companies.\nClaiming 20k from the man who hired your services.")
             self.player.money += 20000
             self.player.karma -= 20
+            self.player.initiativeWinterParty = True
         if success == False:
             self.print_cool("\nYou fail to hack through the systems, losing yourself reputation, but your refutation of fufiling the request to hack grants you additional karma points.")
             self.player.streetCred -= 20
             self.player.karma += 10
+            self.player.initiativeWinterParty = False
+
+
     def event2(self):
         self.print_cool("You are met with a tiny child.\n")
         self.print_cool("He looks at you longingly.\n")
@@ -44,8 +48,31 @@ class phantomRouteEvents:
             choice = input("(1), (2), or (3)")
             if choice == "1":
                 self.player.money -= 20
+                self.player.karma += 10
                 self.print_cool("\n You give him 20 chips, he becomes very excited and happy.\n He runs off into a back alley")
+                break
             if choice == "2":
-                self.print_cool("")
-                
+                self.print_cool("\n The tiny child, with a surprising amount of force, shoves you to the ground and takes your wallet.\n You lose 500 chips.")
+                self.player.money -= 500
+                break
+            if choice == "3":
+                self.print_cool("\nThe child gets scared and runs back away from you while crying and in tears.\n")
+                self.player.karma -= 20
+                break
+    def event3(self):
+        if self.player.initiativeWinterParty == True:
+            self.print_cool("As the year closes down and you enter the winter months, you are honored with an invitiation to Initiative Enterprises winter celebration.\n")
+            self.print_cool("This invitation comes with great honor and importance.\n")
+            while True:
+                choice1 = input("Go to the party? (1) Yes, (2) No")
+                if choice1 == "1":
+                    self.print_cool("You prepare yourself. Of all people why you? The shadow that works behind the scenes? Why is Initiative Enterprises choosing a person as such to attend such a prestigeous event?")
+                    self.print_cool("\n You straighten your tuxedo, shine your shoes, spray your best fragrance, and enter the limo that the Initiative brought to the door of your wonderful mansion.")
+                    break
+                if choice1 == "2":
+                    self.print_cool("This year was uneventful. You eat, sleep, work, repeat. This year causes you no change in any stats.")
+                    self.player.initiativeWinterParty == False
+                    break
+        else:
+            self.print_cool("This year was uneventful. You eat, sleep, work, repeat. This year causes you no change in any stats.")
 

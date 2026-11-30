@@ -86,7 +86,7 @@ def opening():
     if (doing == "bad"):
         printCool("Shucks, try to feel better before playing\nbut ok.") # BRO I KEEP TYPING IN JS ON ACCIDENT IM GONNA TWEAKK
     else:
-        printCool("Glad to hear it! Unless you said you felt bad in which case\nI am deeply sorry. Have fun!")
+        printCool("Glad to hear it! Unless you said you felt bad in which case\nI am sorry. Have fun!")
     printCool("\nHeres the Game!!!")
 
 def setup():
@@ -119,14 +119,13 @@ def setup():
 
 
 def eventPhantom():
-    events = phantomRouteEvents(p1, printCool, minigameTypeWord)
+    eventFunctionsPhantom = phantomRouteEvents(p1, printCool, minigameTypeWord)
     if p1.year == 1:
-        events.event1()
-        p1.year += 1
+        eventFunctionsPhantom.event1()
     elif p1.year == 2:
-        printCool("Event two here")
+        eventFunctionsPhantom.event2()
     elif p1.year == 3:
-        printCool("Event three here")
+        eventFunctionsPhantom.event3()
 
 def eventCriminal():
     printCool("Add criminal event class and event segments here")
@@ -140,7 +139,7 @@ def main():
 
     while True:
         if currentPage == "Homepage":
-            printCool("It is currently your number " + str(p1.year) + " year. Once you turn 60 you die.\n")
+            printCool("It is currently your number " + str(p1.year) + " year. Once you hit year 60 you die.\n")
             printCool("To enter settings type the number (1)  \n")
             printCool("To advance to the next year type (2)  \n")
             printCool("To end the game type (3)  \n")
@@ -148,7 +147,7 @@ def main():
             if currentInput == "1":
                 printCool("For speed of text please input a number from 1-100\nSmaller number means faster text.")
                 while True:
-                    printSettingInput = input("Enter a number from 1-100: ").strip()
+                    printSettingInput = input("\nEnter a number from 1-100, [The suggested amount is 10]:").strip()
                     try:
                         speed = int(printSettingInput)
                         if 1 <= speed <= 100:
@@ -156,18 +155,22 @@ def main():
                         printCool("Please enter a number from 1 to 100.\n")
                     except ValueError:
                         printCool("Please enter a number from 1 to 100.\n")
-                timeForMessage = speed / 100
+                timeForMessage = speed / 500
                 printCool("Text speed set to " + str(speed) + ".")
 
             if currentInput == "2":
                 if p1.type == "Phantom":
                     eventPhantom()
+                    p1.year += 1
                 if p1.type == "Rich":
                     printCool("Rich event here")
+                    p1.year += 1
                 if p1.type == "Average":
                     printCool("Average event here")
+                    p1.year += 1
                 if p1.type == "Criminal":
                     printCool("Criminal event here")
+                    p1.year += 1
 
             if currentInput == "3":
                 currentPage = "End"
