@@ -1,5 +1,5 @@
 class phantomRouteEvents:
-    def __init__(self, player, print_cool, minigame_type_word):
+    def __init__(self, player, print_cool, minigame_type_word, minigame_guess_the_number):
         self.player = player
         self.print_cool = print_cool
         self.minigame_type_word = minigame_type_word
@@ -67,7 +67,58 @@ class phantomRouteEvents:
                 choice1 = input("Go to the party? (1) Yes, (2) No")
                 if choice1 == "1":
                     self.print_cool("You prepare yourself. Of all people why you? The shadow that works behind the scenes? Why is Initiative Enterprises choosing a person as such to attend such a prestigeous event?")
-                    self.print_cool("\n You straighten your tuxedo, shine your shoes, spray your best fragrance, and enter the limo that the Initiative brought to the door of your wonderful mansion.")
+                    self.print_cool("\nYou straighten your tuxedo, shine your shoes, spray your best fragrance, and enter the limo that the Initiative brought to the door of your wonderful mansion.")
+                    self.print_cool("\nAs you enter the party you are met with a short large man, dressed appropriatly for the event.")
+                    self.print_cool("\nHe flashes a glance at you as if you dont belong and avoids your presence.")
+                    self.print_cool("\nAs the night continues, dances unfold, parties play out and you see smiles all around.")
+                    self.print_cool("\nIgnoring the strange man from the beginning you begin to enjoy yourself. Enjoy the night.")
+                    self.print_cool("\nYou feel free, for the first time in a long time.")
+                    self.print_cool("\nThen...")
+                    self.print_cool("\n\nSomething feels wrong. Different. Something is happening.")
+                    self.print_cool("\nYou notice changes in peoples behaviors, small changes in body movement within the general crowd.")
+                    self.print_cool("\nYou think back to the strange man and wonder if he had anything to do with this.")
+                    self.print_cool("\nA sudden crowd rushes from their seats in the bar, a large commotion is caused with yelling and a collective want for exit. The commotion causes the general public to move out and away from the building.")
+                    self.print_cool("\nMore and more people follow, not wanted to be caught in whatever could be causing this mess.")
+                    self.print_cool("\nYou decide to do something.\n\n")
+                    while True:
+                        choice2 = input("(1): Try and find the strange man who greeted you\n(2): Leave the party\n(3): Move towards the crowd  ")
+                        if choice2 == "1":
+                            self.print_cool("\nYou try and find the strange man from before.")
+                            self.print_cool("\nAs you walk through the incredibly large hall you notice the man sitting on a balcony, watching the commotion using theatre glasses.")
+                            self.print_cool("\nYou bolt up the stairs and reach the doors leading to the balcony.")
+                            self.print_cool("\nYou push the doors open and see him sitting in the same position with a table followed with an empty chair in front of him.")
+                            self.print_cool("\nYou take a seat.")
+                            self.print_cool("\nMark - 'Hello I'm mark.' ")
+                            self.print_cool("\nMark - 'Why did you come up here? and for me spesifically at that.'")
+                            self.print_cool("\n\n You respond: ")
+                            self.print_cool("\n(1): 'Why are you looking at the people down there?'\n(2) 'Do you know whats happenning down there?'\n(3) Shove and threaten him to tell you everything he knows.\n(4) Leave the balcony")
+                            while True:
+                                choice3 = input("(1), (2), (3), or (4)")
+                                if choice3 == "1":
+                                    self.print_cool("\nMark - Because I know what they are running from.")
+                                    self.print_cool("\n'And what would that be?'")
+                                    self.print_cool("\nMark - 'Initiative released a new project. A powerful project. One strong enough to stop even you. Yes, yes, I know who you are oh big mighty phantom' he chuckles.")
+                                    self.print_cool("\nMark - 'The Initiative doesnt like you very much. In fact they sent you here to take you down. Your expertise with hacking is what led to this.'")
+                                    self.print_cool("\nMark - 'They think you'll go rouge. Im only telling you because its too late for me. Far too late. Initiative has a chip inside me that'll disable my heart.'")
+                                    self.print_cool("\nMark - 'They have told me my death date. Only 10 minutes from now, just enough time to see this unfold.'")
+                                if choice3 == "2":
+                                    self.print_cool("\nMark - 'Yes. Since the Initiative lost control of Ruby, a program that attepmtps to integrate everyone into itself, they have begun to take out threats to the project while they try to contain Ruby.'")
+                                    self.print_cool("\nMark - 'Down there Ruby is simply playing with the people. For now. Light scares, flashing lights, no cyber damage.'")
+                                    self.print_cool("Mark - 'Should she want to do worse, everyone in here would be dead. Maybe even you. Phantom.'")
+                                if choice3 == "3":
+                                    self.print_cool("\nMark - 'WOAH there buddy, lets calm down. we dont need to get violent.'")
+                                    self.print_cool("\nMark - 'Im willing to communicate with you.'")
+                                    self.player.charisma -= 1
+                                if choice3 == "4":
+                                    break
+                            self.print_cool("\nYou walk away from the man.")
+                            self.print_cool("\nNow learning of Ruby you decide to take action.")
+                            
+                            
+                        if choice2 == "2":
+                            self.print_cool("You exit the party and return to your home, safe, away from any potential danger.")
+                        if choice2 == "3":
+                            self.print_cool("You move towards the exiting crowd and try to understand whats going on.")
                     break
                 if choice1 == "2":
                     self.print_cool("This year was uneventful. You eat, sleep, work, repeat. This year causes you no change in any stats.")

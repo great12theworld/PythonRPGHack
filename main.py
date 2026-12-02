@@ -119,7 +119,7 @@ def setup():
 
 
 def eventPhantom():
-    eventFunctionsPhantom = phantomRouteEvents(p1, printCool, minigameTypeWord)
+    eventFunctionsPhantom = phantomRouteEvents(p1, printCool, minigameTypeWord,minigameGuessTheNumber)
     if p1.year == 1:
         eventFunctionsPhantom.event1()
     elif p1.year == 2:
