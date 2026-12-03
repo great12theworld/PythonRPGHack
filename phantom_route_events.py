@@ -108,17 +108,36 @@ class phantomRouteEvents:
                                 if choice3 == "3":
                                     self.print_cool("\nMark - 'WOAH there buddy, lets calm down. we dont need to get violent.'")
                                     self.print_cool("\nMark - 'Im willing to communicate with you.'")
-                                    self.player.charisma -= 1
+                                    self.player.karma -= 1
                                 if choice3 == "4":
+                                    self.print_cool("\nYou exit the balcony and move downstairs.")
                                     break
-                            self.print_cool("\nYou walk away from the man.")
-                            self.print_cool("\nNow learning of Ruby you decide to take action.")
-                            
+                            choice2 = "3"
+                            break
                             
                         if choice2 == "2":
-                            self.print_cool("You exit the party and return to your home, safe, away from any potential danger.")
+                            self.print_cool("\nYou exit the party and return to your home, safe, away from any potential danger.")
+                            break
                         if choice2 == "3":
-                            self.print_cool("You move towards the exiting crowd and try to understand whats going on.")
+                            self.print_cool("\nYou move towards the exiting crowd and try to understand whats going on.")
+                            self.print_cool("\nAs you move towards the crowd you begin towards the crowd you see the lights flicker behind them above the bar.")
+                            self.print_cool("\nThe people yell and screm running away.")
+                            self.print_cool("\nYou have to come to the decision between running away with the crowd or investigating.")
+                            while True:
+                                choice4 = input("\n(1): Run away with the crowd. (2): Investigate the lights")
+                                if choice4 == "1":
+                                    self.print_cool("\nYou exit the party and return to your home, safe, away from any potential danger.")
+                                if choice4 == "2":
+                                    self.print_cool("\nYou move closer into the bar from which all the people are running from.")
+                                    self.print_cool("\nThe lights go out in the already dimly lit bar, now emptied of people. A display of different drinks are set half empty across the bar.")
+                                    self.print_cool("\nThe lights begin to fliciker violently on and off, an increasingly loud hum eminates from the jukebox in the corner.")
+                                    self.print_cool("\nYou see a ghost like figure almost that appears directly in front of you between flickers, sitting on the bar.")
+                                    self.print_cool("\nShe looked like she was laughing in betwen the frames of light.")
+                                    self.print_cool("\nA distorted voice comes from the figure,  'HAHAHA, did you see how they reacted' she continues to laugh")
+                                    self.print_cool("\n ?? - 'I cant imagine being one of those lol.'")
+                                    self.print_cool("\nYou question her intentions. Unsure whether she intends to harm people or not.")
+                                    self.print_cool("\nShe doesnt seem inhently harmful.")
+                                    self.print_cool("")
                     break
                 if choice1 == "2":
                     self.print_cool("This year was uneventful. You eat, sleep, work, repeat. This year causes you no change in any stats.")
