@@ -126,6 +126,8 @@ def eventPhantom():
         eventFunctionsPhantom.event2()
     elif p1.year == 3:
         eventFunctionsPhantom.event3()
+    elif p1.year == 4:
+        eventFunctionsPhantom.event4()
 
 def eventCriminal():
     printCool("Add criminal event class and event segments here")
@@ -181,7 +183,7 @@ def main():
             print(vars(p1))
             insert = input("Terminate program? ")
             choice = insert.strip().lower()
-            if choice in ("yes", "y", "ye"):
+            if choice in ("yes", "y", "ye", "yeah"):
                 printCool("Terminating...")
             elif choice in ("no", "n"):
                 timeForMessage = 0.07
