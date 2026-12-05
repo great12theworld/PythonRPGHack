@@ -20,7 +20,7 @@ class player:
         self.type = type
         self.year = 1
 
-        def removeMoney(self,amount): #basicaly, if you have the money then returns and takes away that money, if not then doesnt and reutrns false
+        def removeMoney(self,amount): #basically, if you have the money then returns and takes away that money, if not then doesnt and reutrns false
             if amount <= self.money:
                 self.money -= amount
                 printCool("\nPaid out " + str(amount) + " chips")
