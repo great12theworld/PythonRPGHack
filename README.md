@@ -23,3 +23,5 @@ after that, this should show up, click on the button that says "view raw" and th
 **Once at the home page you can enter the number "1" in order to change the speed of the text, you cant use "2" to progress the story and "3" to exit the game, exiting the game will cause all data to be wiped.**
 
 **AI Usage: Ai was used to debug and served as an assistant to help give me advice on the structure of the program.**
+
+
