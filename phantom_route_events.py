@@ -3,6 +3,7 @@ class phantomRouteEvents:
         self.player = player
         self.print_cool = print_cool
         self.minigame_type_word = minigame_type_word
+        self.guessthenumber = minigame_guess_the_number
 
     def event1(self): #the first event
         self.print_cool("Event of the year.\nYou are offered a job from Initiative Enterprises.\n")
@@ -178,8 +179,7 @@ class phantomRouteEvents:
                     choice2 = input("\n\n(1) Drink it (2) Dont drink it and lose your money")
                     if choice2 == "1":
                         self.print_cool("\nShortly after consuming the questionable drink you begin to feel funny.")
-                        self.print_cool("\nA type of pain develops in your stomach, this drink is clearly not intended for someone of your composure")
-                        self.guessthenumber()
+                        self.print_cool("\nA type of pain develops in your stomach, this drink is clearly not intended for someone of your composure")  
                         self.print_cool("\nYou start to hurt significantly, and you take a heavy hit to your health.")
                         self.player.health -= 40
                         break
@@ -199,7 +199,6 @@ class phantomRouteEvents:
                     if choice2 == "1":
                         self.print_cool("\nShortly after consuming the questionable drink you begin to feel funny.")
                         self.print_cool("\nA type of pain develops in your stomach, this drink is clearly not intended for someone of your composure")
-                        self.guessthenumber()
                         self.print_cool("\nYou start to hurt significantly, and you take a heavy hit to your health.")
                         self.player.health -= 40
                         break
@@ -208,7 +207,8 @@ class phantomRouteEvents:
                         break
                     break
             break
-        self.print_cool("\n\n\n\nThis is the end of this phase of development as I intend to move onto bigger things. feel free to end the game.")
+        self.print_cool("\n You choose to exit the building and return home")
+        self.print_cool("\n\n\n\nThis is the end of this phase of development as I intend to move onto bigger things. feel free to end the game. There is no more content.")
 
 
 

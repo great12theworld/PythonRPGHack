@@ -115,7 +115,7 @@ def setup():
         else:
             printCool("Please enter a number from 1 to 4.\n")
 
-    printCool("You have selected the route of the " + p1.type + ". Good luck, your setup has been complete, type in SETTINGS in all caps to enter the settings page.")
+    printCool("You have selected the route of the " + p1.type + ". Good luck, your setup has been complete")
 
 
 def eventPhantom():
@@ -191,7 +191,7 @@ def main():
             else:
                 printCool("I didn't understand. Terminating anyway.")
             time.sleep(3)
-            sys.exit(0)
+            sys.exit(0) # this exits the system without ur permission
 
 
 opening()
